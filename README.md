@@ -32,16 +32,23 @@ Select the file you want to run<BR>
 Select Install<BR><BR>
 
 <h2>Using a Web Flasher</h2>
+If no .bim file is available you can flash your device and "backup" the flashed image to a .bin file <BR><BR>
 Plug the T-Deck in the a computer<BR>
 Browse to the site that has the Web Flasher<BR>
-Find the software you need to install<BR><BR>
+Find the software you need and install it<BR><BR>
+Use a program to copy theflashed image to a bin file M5Burner is one option<BR>
+In the standalone M5BUrner use the Firmware Exporter function<BR>
+<img width="655" height="569" alt="image" src="https://github.com/user-attachments/assets/15197e8d-6b64-4664-9352-b64d74b31813" /><BR>
+Rename and copy this file to you SD Card <BR>
+Reflash your device with Launcher and use Launcher to run the copied file<BR>
+
 
 
 <h2>Sites</h2>
 Launcher https://bmorcelli.github.io/Launcher/<BR>
 Meshtastic https://flasher.meshtastic.org<BR>
 Meshcore https://meshcore.io/flasher<BR>
-Nexus<BR>
+Nexus https://anubisdarkwatch.github.io/Nexus-GO/ <BR>
 Squatchwatch<BR>
 Bruce<BR>
 Maurarder<BR>
