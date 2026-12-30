@@ -39,7 +39,7 @@ Find the software you need and install it<BR><BR>
 Use a program to copy theflashed image to a bin file M5Burner is one option<BR>
 In the standalone M5BUrner use the Firmware Exporter function<BR>
 <img width="327" height="285" alt="image" src="https://github.com/user-attachments/assets/15197e8d-6b64-4664-9352-b64d74b31813" /><BR>
-Rename and copy this file to you SD Card <BR>
+Rename and copy this file to your SD Card <BR>
 Reflash your device with Launcher and use Launcher to run the copied file<BR>
 
 
